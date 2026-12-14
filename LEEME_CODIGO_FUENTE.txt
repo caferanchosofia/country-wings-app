@@ -1,0 +1,8 @@
+COUNTRY WINGS - CODIGO FUENTE (GitHub + Vercel con build automatica)
+====================================================================
+
+IMPORTANTE: al subir a GitHub arrastra TODO lo de DENTRO de esta carpeta,
+incluyendo las CARPETAS src/ y static_pwa/ COMPLETAS. Si falta src/ el build
+de Vercel falla con: "Failed to resolve /src/main.jsx".
+
+vercel.json ya trae: Build Command = npm run build | Output Directory = public.
